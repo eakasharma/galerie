@@ -1,0 +1,14 @@
+# Ignore compiled Java classes
+webapp/WEB-INF/classes/
+*.class
+
+# Ignore IDE specific folders
+.vscode/
+.idea/
+.settings/
+.classpath
+.project
+
+# Ignore compiled archives
+*.jar
+*.war
