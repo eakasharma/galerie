@@ -43,7 +43,7 @@ The application rigorously follows the Model-View-Controller (MVC) design patter
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/eakasharma/galerie.git](https://github.com/eakasharma/galerie.git)
+    git clone "https://github.com/eakasharma/galerie.git"
     cd galerie
     ```
 
